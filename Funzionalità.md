@@ -1,20 +1,8 @@
-# Funzionalità
+# Funzionalità Implementate
 
-## Gestione delle piante
-- Ogni Pianta attraversa quattro stati (Sana, Appassita, Corrotta, Curata) tramite tre azioni disponibili al giocatore: annaffia(), trascura(), purifica()
-- Le piante possono anche degradare in modo casuale con il passare del tempo di gioco (azione "Nuovo giorno"), indipendentemente dalle azioni del giocatore,
-  con probabilità diversa in base allo stato corrente
-- Lo stato di una pianta è visibile tramite getDescrizioneStato()
+Il progetto implementa le meccaniche core di gestione del giardino e delle entità che lo popolano:
 
-## Gestione del giardino
-- Un'unica collezione di tutte le piante del gioco, incapsulata (accessibile solo in lettura dall'esterno tramite getPiante())
-- Giardino espone anche nuovoGiorno(Random), che applica il passare del tempo a tutte le piante contenute
-
-## Persistenza
-- Salvataggio e caricamento dello stato completo del giardino su file
-- Alla prima esecuzione (nessun salvataggio esistente) viene creato automaticamente un giardino con piante di esempio
-- Salvataggio automatico alla chiusura dell'applicazione
-
-## Interfaccia grafica
-- Vista JavaFX con lista delle piante attive, stato selezionato visibile, pulsanti per annaffiare/trascurare/purificare la pianta selezionata, avanzare di un   
-  giorno, e salvare manualmente
+*   **Gestione del Giardino**: Il giocatore può visualizzare lo stato del proprio giardino, interagire con le piante presenti e monitorarne l'evoluzione.
+*   **Ciclo Vitale delle Piante**: Ogni pianta reagisce alle interazioni (o alla mancanza di esse) evolvendo in diversi stati. I possibili stati di una pianta includono: *Sana*, *Curata*, *Appassita* e *Corrotta*.
+*   **Interfaccia Grafica**: L'applicativo espone un'interfaccia utente (UI) sviluppata in JavaFX, che permette al giocatore di visualizzare visivamente lo stato del giardino e compiere azioni in modo intuitivo.
+*   **Salvataggio e Caricamento**: I progressi del giocatore, inclusi lo stato attuale delle piante e i "Ricordi", possono essere salvati e ricaricati in sessioni successive.
